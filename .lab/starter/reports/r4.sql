@@ -1,0 +1,2 @@
+-- r4. Columns: title: the titles of jobs that ask for both the skill named SQL and the skill named Python. A to Z by title.
+-- One SELECT statement (a WITH ... SELECT is fine), ending with a semicolon and an ORDER BY. Exact columns and rules: .lab/README.md.

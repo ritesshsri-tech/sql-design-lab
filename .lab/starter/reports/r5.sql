@@ -1,0 +1,2 @@
+-- r5. Columns: id, applied_on, days_since_previous: every application with the number of days since the application before it, counting applications by applied_on and then by id. The first one has NULL. Order by applied_on, then id.
+-- One SELECT statement (a WITH ... SELECT is fine), ending with a semicolon and an ORDER BY. Exact columns and rules: .lab/README.md.

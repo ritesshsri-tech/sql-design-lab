@@ -1,0 +1,2 @@
+-- r2. Columns: company, title, salary_eur: for each company the best-paid job that has a salary (ignore jobs with no salary; if two jobs tie, the lower job id). Companies without such a job do not appear. Highest salary first; same salary: company name A to Z.
+-- One SELECT statement (a WITH ... SELECT is fine), ending with a semicolon and an ORDER BY. Exact columns and rules: .lab/README.md.

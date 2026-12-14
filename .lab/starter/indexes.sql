@@ -1,0 +1,4 @@
+-- indexes.sql. Task: two CREATE INDEX statements, run after schema.sql:
+--   1. an index on application (job_id)
+--   2. an index on job (company_id, posted_on)   (the column order matters)
+-- Why: a foreign key column is not indexed automatically in PostgreSQL; searching by it needs an index.

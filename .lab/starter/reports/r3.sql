@@ -1,0 +1,2 @@
+-- r3. Columns: month, applications, running_total: applications per month (month as text YYYY-MM) with a running total of all applications up to and including that month. Months without applications do not appear. Oldest month first.
+-- One SELECT statement (a WITH ... SELECT is fine), ending with a semicolon and an ORDER BY. Exact columns and rules: .lab/README.md.

@@ -1,0 +1,2 @@
+-- r1. Columns: company, jobs: every company with its number of jobs, companies with 0 jobs included. Most jobs first; same count: company name A to Z.
+-- One SELECT statement (a WITH ... SELECT is fine), ending with a semicolon and an ORDER BY. Exact columns and rules: .lab/README.md.

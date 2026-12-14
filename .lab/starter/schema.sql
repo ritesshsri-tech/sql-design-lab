@@ -1,0 +1,4 @@
+-- schema.sql. Task: write the job-radar database from scratch: five tables with exactly the columns and rules in
+-- .lab/README.md (section "schema.sql"). Write only CREATE TABLE statements here, no INSERTs: the check loads the
+-- sample rows itself. Create the tables in an order that works (a table must exist before another one points at it).
+-- Test it:   dropdb --if-exists mylab && createdb mylab && psql -d mylab -v ON_ERROR_STOP=1 -f schema.sql -f .lab/seed-data.sql
